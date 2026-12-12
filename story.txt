@@ -1,0 +1,5 @@
+The sun rises in the east.
+A boy is playing in the garden.
+Trees give us shade and fruits.
+Birds are flying in the sky.
+Python is fun to learn.
